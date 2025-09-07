@@ -1,65 +1,73 @@
-# Let's Chat
+# Let's Chat 🚀
 
-A real-time chat application. Another fun side project :)
+An open-source, full-stack real-time chat application built with React, TailwindCSS, Firebase, Node.js, Express, MongoDB, and Socket.io.
 
-![Screenshot from 2022-09-07 16-27-25](https://user-images.githubusercontent.com/66206865/188901222-8eefabe5-8ca2-4305-aeb3-3afa37b304b3.png)
+<p align="center">
+  <b>Live, secure, and modern chat for everyone.</b>
+</p>
 
-![Screenshot from 2022-09-07 17-11-16](https://user-images.githubusercontent.com/66206865/188900580-01d0d3ca-b242-4f48-99cf-96edeeb5f1db.png)
+## Tech Stack
 
-GIFs are attached at the end.
+- **Frontend:** React, TailwindCSS
+- **Authentication:** Firebase
+- **Backend:** Node.js, Express
+- **Database:** MongoDB
+- **Real-time:** Socket.io
 
-## Technologies Used
+## Features
 
-- React and TailwindCSS for the frontend
-- Firebase for authentication
-- Node/Express for creating API endpoints
-- MongoDB for storing chat room members and their messages
-- Socket.io for making the app real-time
-
-## Basic Features
-
-- Users can register/login via email and password.
-- Profile page where users can update their avatar and display name.
-- Generate random avatars using [DiceBear API](https://avatars.dicebear.com/docs/http-api)
-- Users can create a room to chat with others.
-- Users can see online status.
-- Search functionality.
-- Chatting is real-time.
-- Emoji picker is also integrated.
-- Dark mode can be enabled.
+- 🔒 Secure registration/login via email & password
+- 🖼️ Profile page with avatar and display name updates
+- 🎲 Random avatar generation ([DiceBear API](https://avatars.dicebear.com/docs/http-api))
+- 💬 Create chat rooms and chat in real-time
+- 🟢 Online status indicators
+- 🔍 User search functionality
+- 😀 Emoji picker integration
+- 🌗 Dark mode support
 
 ## Getting Started
 
-To run this project locally, follow these steps:
+Follow these steps to run the project locally:
 
-1. Clone the repository.
-2. Install the dependencies:
-   - Navigate to the `frontend` directory and run `npm install`.
-   - Navigate to the `server` directory and run `npm install`.
-3. Set up Firebase:
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/lets-chat.git
+   cd lets-chat-main
+   ```
+2. **Install dependencies**
+   ```bash
+   npm install
+   cd frontend && npm install
+   cd ../server && npm install
+   ```
+3. **Set up Firebase**
    - Go to the [Firebase Console](https://console.firebase.google.com/).
    - Create a new project or select an existing one.
-   - Go to the project settings or service accounts section.
-   - Click on "Generate new private key" or a similar option.
-   - Save the downloaded JSON file as `serviceAccountKey.json`.
-   - Place the downloaded `serviceAccountKey.json` file in the `server/config` directory.
-4. Set up Environment Variables:
-   - In the `frontend` directory, create a new file named `.env` based on the `.env.example` file.
-   - Update the values of the environment variables in the `.env` file with your Firebase configuration details.
-   - In the root directory, create a new file named `.env` based on the `.env.example` file.
-   - Update the values of the environment variables in the `.env` file according to your preferences. For example, set the `PORT` variable to specify the desired port for the server and set `MONGO_URI` to your MongoDB connection URI.
-5. Run the server:
-   - Navigate to the `server` directory and run `npm run start`.
-6. Run the client:
-   - Navigate to the `frontend` directory and run `npm start`.
-7. The application will be accessible at `http://localhost:3000`.
+   - In Project Settings, copy your Firebase config and paste values into `frontend/.env`.
+   - For server-side admin, download your service account key and place it in `server/config/serviceAccountKey.json`.
+4. **Set up Environment Variables**
+   - Copy `.env.example` to `.env` in both `frontend` and root, and fill in your values.
+   - For MongoDB, set `MONGO_URI` in root `.env`.
+5. **Start the app**
+   ```bash
+   npm run dev
+   ```
+   The app will be available at [http://localhost:3000](http://localhost:3000).
 
-Please make sure to keep the `serviceAccountKey.json` file and sensitive information secure and not commit them to version control.
+> **Note:** Keep your `serviceAccountKey.json` and `.env` files secure. Never commit secrets to version control.
 
-## GIFs
+## Project Structure
+```
+lets-chat-main/
+├── frontend/   # React + Tailwind client
+├── server/     # Node.js + Express backend
+├── README.md
+└── ...
+```
 
-![chrome-capture-2022-8-7](https://user-images.githubusercontent.com/66206865/188901119-65a05b65-3c76-4c3f-92c5-042d061df8e1.gif)
+## Contributing
+Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
 
-![chrome-capture-2022-8-7 (1)](https://user-images.githubusercontent.com/66206865/188900841-2dfe91c2-eb78-4f70-a013-babe0124ee68.gif)
+## License
+This project is licensed under the ISC License.
 
-![chrome-capture-2022-8-7 (2)](https://user-images.githubusercontent.com/66206865/188900662-a120aef4-ced1-442b-98dd-ab90b4cea7b5.gif)
