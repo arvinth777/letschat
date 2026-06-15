@@ -52,7 +52,6 @@ Follow these steps to run the project locally:
    ```bash
    npm run dev
    ```
-   The app will be available at [http://localhost:3000](http://localhost:3000).
 
 > **Note:** Keep your `serviceAccountKey.json` and `.env` files secure. Never commit secrets to version control.
 
